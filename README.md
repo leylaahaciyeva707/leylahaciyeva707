@@ -1,110 +1,66 @@
-
 <div align="center">
 
-# Hi, I'm Leyla Hajiyeva 👋
+# Leyla Hajiyeva 👋
 
-### Cybersecurity Enthusiast | Blue Team | Computer Science Student
+### Computer Science Student | Cybersecurity | Blue Team
 
-<p>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-0A66C2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Blue%20Team-Defensive%20Security-167D5A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/University-UNEC-6C63FF?style=for-the-badge"/>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-leylaahaciyeva707-181717?logo=github)](https://github.com/leylaahaciyeva707)
+[![Focus](https://img.shields.io/badge/Focus-Defensive%20Security-167D5A)](#)
+[![University](https://img.shields.io/badge/UNEC-Computer%20Science-6C63FF)](#)
 
 </div>
 
----
+## About
 
-## 👩‍💻 About Me
+I am a Computer Science student at **Azerbaijan State University of Economics (UNEC)**, interested in cybersecurity, defensive security operations, programming, and computer networks.
 
-I'm a Computer Science student at **Azerbaijan State University of Economics (UNEC)** with a strong interest in cybersecurity and defensive security operations.
+I enjoy building practical tools, understanding how systems behave, and learning how to detect and investigate security-relevant events.
 
-I am passionate about understanding how systems work, identifying security risks, and learning how to protect digital environments.
+- 🎓 Computer Science student at UNEC
+- 🛡️ Interested in Blue Team, SOC workflows, and security monitoring
+- 🐍 Building with Python and developing Java skills
+- 🌐 Exploring Linux and network security
+- 📚 Learning through hands-on projects and controlled labs
 
-- 🎓 Computer Science Student at UNEC
-- 🛡️ Interested in Blue Team and Cybersecurity
-- 💻 Learning Python and Java programming
-- 🌐 Exploring computer networks and network security
-- 🔍 Interested in security analysis and threat detection
-- 📚 Continuously developing my technical skills
+## Technical interests
 
----
+| Area | Topics and tools |
+|---|---|
+| Programming | Python, Java |
+| Defensive security | Log analysis, authentication monitoring, alert triage |
+| Networking | TCP/IP, IP addressing, network inventory |
+| Systems | Linux, command line, system metrics |
+| Development | Git, GitHub, automated testing |
 
-## 🛠️ Technical Skills & Tools
+## Featured projects
 
-### Programming Languages
+### 🛡️ [Python SOC Log Analyzer](https://github.com/leylaahaciyeva707/python-soc-log-analyzer)
+Parses SSH authentication logs, counts failed login attempts by source IP, and creates threshold-based triage alerts with JSON/CSV reporting.
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-</p>
+### ☕ [Java Security Log Analyzer](https://github.com/leylaahaciyeva707/java-security-log-analyzer)
+A Java 17 command-line project for offline authentication-event parsing and repeated-failure analysis.
 
-### Cybersecurity & Networking
+### 🐧 [Linux System Monitor](https://github.com/leylaahaciyeva707/linux-system-monitor)
+A lightweight Linux utility for CPU, memory, and filesystem metrics.
 
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-</p>
+### 🌐 [Python Network Inventory](https://github.com/leylaahaciyeva707/python-network-inventory)
+An authorization-first TCP inventory tool for explicitly scoped IP addresses and networks.
 
-### Tools & Platforms
+## Training
 
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-</p>
+**CodeTech — Blue Team Training Program**
 
----
+Developing practical understanding of defensive cybersecurity concepts and security operations.
 
-## 🛡️ Areas of Interest
+## Current learning goals
 
-- Blue Team Operations
-- Security Monitoring
-- Network Security
-- Threat Detection
-- Vulnerability Assessment
-- Linux System Administration
-- Cybersecurity Fundamentals
-
----
-
-## 🎓 Training & Development
-
-**CodeTech – Blue Team Training Program**
-
-Developing practical knowledge of defensive cybersecurity concepts and security operations.
-
----
-
-## 📊 GitHub Statistics
+- Strengthen Python and Java fundamentals
+- Improve Linux administration and networking knowledge
+- Build reliable, tested security-focused utilities
+- Practice defensive analysis in controlled lab environments
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=leylahaciyeva707&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leylahaciyeva707&layout=compact&theme=tokyonight&hide_border=true"/>
+**Learning today, securing tomorrow.** 🔐
 
 </div>
-
----
-
-## 🌱 Current Goals
-
-- Improve my Python and Java programming skills.
-- Build practical cybersecurity projects.
-- Develop Blue Team and network security knowledge.
-- Practice security analysis in controlled lab environments.
-- Build a professional cybersecurity portfolio.
-
----
-
-<div align="center">
-
-### "Learning today, securing tomorrow." 🔐
-
-⭐ Thanks for visiting my profile!
-
-</div>
-
