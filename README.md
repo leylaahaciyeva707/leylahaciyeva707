@@ -1,66 +1,73 @@
 <div align="center">
 
-# Leyla Hajiyeva 👋
+# Leyla Hajiyeva
 
-### Computer Science Student | Cybersecurity | Blue Team
+### Computer Science Student · Cybersecurity · Blue Team
+
+Building practical skills in defensive security, Linux, networking, and software development.
 
 [![GitHub](https://img.shields.io/badge/GitHub-leylaahaciyeva707-181717?logo=github)](https://github.com/leylaahaciyeva707)
-[![Focus](https://img.shields.io/badge/Focus-Defensive%20Security-167D5A)](#)
-[![University](https://img.shields.io/badge/UNEC-Computer%20Science-6C63FF)](#)
+[![Focus](https://img.shields.io/badge/Focus-Blue%20Team%20%7C%20SOC-167D5A)](#)
+[![UNEC](https://img.shields.io/badge/UNEC-Computer%20Science-6C63FF)](#)
 
 </div>
 
-## About
+---
 
-I am a Computer Science student at **Azerbaijan State University of Economics (UNEC)**, interested in cybersecurity, defensive security operations, programming, and computer networks.
+## About me
 
-I enjoy building practical tools, understanding how systems behave, and learning how to detect and investigate security-relevant events.
+I am a Computer Science student at **Azerbaijan State University of Economics (UNEC)** with a strong interest in cybersecurity, especially Blue Team operations and defensive security.
+
+I enjoy learning how systems and networks work, analyzing security-related events, and turning that knowledge into practical projects. I am continuously developing my programming, Linux, and networking skills through hands-on work and controlled labs.
 
 - 🎓 Computer Science student at UNEC
 - 🛡️ Interested in Blue Team, SOC workflows, and security monitoring
-- 🐍 Building with Python and developing Java skills
-- 🌐 Exploring Linux and network security
-- 📚 Learning through hands-on projects and controlled labs
+- 💻 Working with Python and Java
+- 🐧 Developing Linux and networking skills
+- 🔍 Practicing log analysis and defensive investigation
 
-## Technical interests
+## Technical skills & interests
 
-| Area | Topics and tools |
+| Area | Technologies and topics |
 |---|---|
 | Programming | Python, Java |
-| Defensive security | Log analysis, authentication monitoring, alert triage |
-| Networking | TCP/IP, IP addressing, network inventory |
-| Systems | Linux, command line, system metrics |
-| Development | Git, GitHub, automated testing |
+| Cybersecurity | Blue Team, SOC fundamentals, authentication log analysis, alert triage |
+| Networking | TCP/IP, IP addressing, TCP port discovery |
+| Operating systems | Linux, command line, system monitoring |
+| Tools & workflow | Git, GitHub, automated testing |
 
 ## Featured projects
 
 ### 🛡️ [Python SOC Log Analyzer](https://github.com/leylaahaciyeva707/python-soc-log-analyzer)
-Parses SSH authentication logs, counts failed login attempts by source IP, and creates threshold-based triage alerts with JSON/CSV reporting.
+Analyzes SSH authentication logs, identifies repeated failed login attempts, and generates threshold-based alerts with JSON and CSV reporting.
 
 ### ☕ [Java Security Log Analyzer](https://github.com/leylaahaciyeva707/java-security-log-analyzer)
-A Java 17 command-line project for offline authentication-event parsing and repeated-failure analysis.
+A Java 17 command-line application for parsing authentication events and reviewing repeated login failures.
 
 ### 🐧 [Linux System Monitor](https://github.com/leylaahaciyeva707/linux-system-monitor)
-A lightweight Linux utility for CPU, memory, and filesystem metrics.
+A lightweight Linux utility that collects CPU, memory, and filesystem usage metrics.
 
 ### 🌐 [Python Network Inventory](https://github.com/leylaahaciyeva707/python-network-inventory)
-An authorization-first TCP inventory tool for explicitly scoped IP addresses and networks.
+A scoped TCP inventory tool for checking explicitly authorized IP addresses and networks.
 
 ## Training
 
 **CodeTech — Blue Team Training Program**
 
-Developing practical understanding of defensive cybersecurity concepts and security operations.
+Developing practical knowledge of defensive cybersecurity concepts and security operations.
 
 ## Current learning goals
 
-- Strengthen Python and Java fundamentals
-- Improve Linux administration and networking knowledge
-- Build reliable, tested security-focused utilities
-- Practice defensive analysis in controlled lab environments
+- Strengthen Python and Java programming skills
+- Deepen Linux administration and networking knowledge
+- Improve security log analysis and incident-triage fundamentals
+- Build maintainable, documented, and tested projects
+- Continue practicing in authorized cybersecurity labs
+
+---
 
 <div align="center">
 
-**Learning today, securing tomorrow.** 🔐
+*Learning continuously. Building responsibly. Securing systems.*
 
 </div>
